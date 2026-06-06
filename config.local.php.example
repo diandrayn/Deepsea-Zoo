@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * Salin file ini menjadi config.local.php dan isi kredensial SMTP Anda.
+ * config.local.php tidak perlu di-commit ke git.
+ *
+ * Gmail: aktifkan 2FA, buat App Password di
+ * https://myaccount.google.com/apppasswords
+ * lalu paste di SMTP_PASS (bukan password login biasa).
+ */
+define('SMTP_PASS', 'xxxx xxxx xxxx xxxx');
